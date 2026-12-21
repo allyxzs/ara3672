@@ -1,0 +1,33 @@
+{
+ "n": 3672,
+ "name": "Railways & Stations Bearing & Waypoint Calculator",
+ "function": "works bearings for rail journeys from your own north/east offsets: distance, true and magnetic bearing, pace count",
+ "palette": "#a78bfa",
+ "layout": "rail",
+ "port": 36720,
+ "defaults": [
+  224.0,
+  168.0,
+  9.0,
+  0.75
+ ],
+ "result": [
+  280.0,
+  36.87,
+  27.87,
+  373333.33
+ ],
+ "inputs": [
+  "North offset (km)",
+  "East offset (km)",
+  "Magnetic declination (deg, east +)",
+  "Pace length (m)"
+ ],
+ "outputs": [
+  "Straight-line distance (km)",
+  "True bearing (deg)",
+  "Magnetic bearing (deg)",
+  "Paces to walk it"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M42 110 L54 12 M78 110 L66 12 M30 92 H90 M36 62 H84 M42 34 H78\" stroke=\"#a78bfa\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
