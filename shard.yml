@@ -1,0 +1,10 @@
+name: ara3672
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Railways & Stations Bearing & Waypoint Calculator — works bearings for rail journeys from your own north/east offsets: distance, true and magnetic bearing, pace count (ARA 3672, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3672:
+    main: src/main.cr
